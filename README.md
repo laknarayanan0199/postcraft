@@ -186,7 +186,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@laknarayanan0199](https://github.com/laknarayanan0199)
 
 ---
 
