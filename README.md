@@ -31,7 +31,7 @@ A modern, responsive blog platform built with **Next.js 14** and powered by the 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/nextjs-blog-platform.git
+   git clone https://github.com/laknarayanan0199/postcraft.git
    cd nextjs-blog-platform
    ```
 
